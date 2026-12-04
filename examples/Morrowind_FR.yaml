@@ -1,0 +1,13 @@
+# Demonstration dictionary; not a complete localization.
+- Type: Potion
+  ID: potion_cyro_brandy_01
+  EN: Cyrodiilic Brandy
+  FR: Brandy de Cyrodiil
+- Type: Ingredient
+  ID: ingred_bread_01
+  EN: Bread
+  FR: Pain
+- Type: GMST
+  ID: sValue
+  EN: Value
+  FR: Valeur

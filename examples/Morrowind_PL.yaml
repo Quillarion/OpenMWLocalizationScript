@@ -1,0 +1,13 @@
+# Demonstration dictionary; not a complete localization.
+- Type: Potion
+  ID: potion_cyro_brandy_01
+  EN: Cyrodiilic Brandy
+  PL: Cyrodiilska Brandy
+- Type: Ingredient
+  ID: ingred_bread_01
+  EN: Bread
+  PL: Chleb
+- Type: GMST
+  ID: sValue
+  EN: Value
+  PL: Wartość
