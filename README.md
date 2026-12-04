@@ -1,4 +1,4 @@
-![OpenMW Localization Script](assets/banner.jpg)
+![OpenMW Localization Script](assets/banner.png)
 
 # OpenMW Localization Script
 
