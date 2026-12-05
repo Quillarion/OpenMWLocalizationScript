@@ -478,21 +478,60 @@ Localization coverage must therefore be evaluated according to the original sour
 
 OpenMW Localization Script applies translations through the Lua API rather than editing record names through the original Morrowind Construction Set.
 
-For supported record types, this approach can allow translated names that exceed the name length restrictions imposed by certain traditional editing tools.
+For supported record types, this approach allows translated names to exceed the name length restrictions imposed by certain traditional editing tools.
+
+### 8.1. Extended Record Names
+
+Extended record names allow dictionary authors to:
+
+- Avoid forced abbreviations.
+- Preserve the complete meaning of original names.
+- Use natural grammatical structures.
+- Maintain consistent localization terminology.
+- Create longer and more descriptive record names.
 
 This is particularly useful for languages in which translated names may be significantly longer than their English equivalents.
 
-However, runtime record modification does not guarantee that every translated name will fit correctly within every game interface.
+The same functionality can also be used to expand abbreviated names without changing the original language.
 
-Dictionary authors should verify:
+### 8.2. OpenMW User Interface Behavior
 
-- Inventory display.
-- Tooltips.
-- Dialogue and interface references.
-- Text wrapping.
-- Other relevant interface elements.
+Extended record names have been tested using OpenMW 0.51.0.
 
-The script does not automatically shorten translated names or enforce a universal display length limit.
+During testing, the OpenMW user interface demonstrated two approaches to displaying longer names:
+
+- Dynamic expansion of interface elements to accommodate longer text.
+- Automatic text truncation using an ellipsis (...) when available display space is limited.
+
+These behaviors allow extended record names to integrate naturally with the game interface while maintaining a clean and consistent appearance.
+
+Text truncation performed by the interface does not shorten the underlying localized record name.
+
+### 8.3. Technical Considerations
+
+OpenMW Localization Script does not automatically shorten translated names or enforce a universal name length limit.
+
+However, this does not imply that record names have unlimited length or that every interface element can display arbitrarily long text in full.
+
+The actual display behavior may depend on:
+
+- The interface element displaying the localized name.
+- Screen resolution.
+- Interface scaling.
+- Font configuration.
+- Third-party interface modifications.
+
+Dictionary authors should verify extended names in relevant in-game contexts, including inventory screens, tooltips, trading interfaces and other locations where localized names are displayed.
+
+### 8.4. Record Type Availability
+
+Extended name support applies only to record types and fields that can currently be localized by OpenMW Localization Script.
+
+It does not enable localization of unsupported record types.
+
+For example, extended names cannot currently be applied to Armor or Weapon records through OLS 0.1.0 ALPHA.
+
+Support for additional record types depends on the capabilities of the official OpenMW Lua API.
 
 ## 9. Localization Scope
 
