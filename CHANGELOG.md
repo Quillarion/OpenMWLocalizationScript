@@ -38,6 +38,15 @@ This release provides the foundation for future expansion towards comprehensive 
 - Support for multiple language-specific dictionaries within a shared dictionary directory.
 - Independent maintenance and distribution of translation dictionaries.
 
+#### Extended Record Name Support
+
+- Runtime name replacement beyond traditional editor name length restrictions for supported record types.
+- Support for longer, more descriptive localized names.
+- Support for replacing abbreviated original names with complete words.
+- No script-imposed universal name length limit.
+- In-game verification of dynamic interface expansion.
+- In-game verification of automatic ellipsis-based text truncation where display space is limited.
+
 #### Supported Record Types
 
 Initial localization support for 11 record types:
@@ -181,6 +190,9 @@ Completed testing includes:
 - 4 final regression tests.
 - 5 final distribution and installation tests.
 - Polish and French localization verification.
+- Extended record name verification.
+- Dynamic interface expansion verification.
+- Ellipsis-based text truncation verification.
 - Exact ID and English fallback matching.
 - Active and inactive dictionary isolation.
 - Plugin load order overrides.
