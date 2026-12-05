@@ -33,8 +33,39 @@ The current ALPHA version represents the first step towards this goal. Its capab
 - **Translation deduplication** – identical fallback translations are merged internally.
 - **Conflict detection** – ambiguous fallback translations are automatically disabled.
 - **Full text localization** – supports book contents and magic effect descriptions.
+- **Extended name lengths** – bypasses traditional editor name length restrictions for supported record types, allowing natural translations without forced abbreviations.
 - **Detailed logging** – provides translation statistics, conflict reports and dictionary validation messages.
 - **Error handling** – invalid entries and unreadable dictionaries are reported without interrupting the processing of other valid dictionaries.
+
+## Beyond Traditional Name Length Restrictions
+
+Traditional Morrowind editing tools can impose restrictive name length limits, forcing translators and mod creators to shorten names, use abbreviations or omit important details.
+
+By applying localized names directly at runtime, OLS bypasses these traditional editing restrictions for supported record types.
+
+This allows translators and mod creators to:
+
+- Use complete words instead of forced abbreviations.
+- Preserve the full meaning of original names.
+- Create more natural and grammatically correct translations.
+- Maintain consistent terminology across the game and its mods.
+- Use longer, more descriptive names without modifying the original plugins.
+
+This is particularly valuable for languages in which translated names are naturally longer than their English counterparts.
+
+OLS can also be used to replace abbreviated original names with clearer, more descriptive alternatives in the same language.
+
+### OpenMW Interface Compatibility
+
+Extended names integrate naturally with the OpenMW user interface.
+
+During testing with OpenMW 0.51.0, interface elements dynamically expanded to accommodate longer text. Where available space was limited, names were gracefully shortened using an ellipsis (...), maintaining a clean and consistent appearance.
+
+The exact display behavior may depend on the interface element, screen resolution and interface scaling.
+
+For additional technical information, see [Record Names and Length Limitations](docs/SUPPORTED_RECORDS.md#8-record-names-and-length-limitations).
+
+**Translate for meaning, not for character limits.**
 
 ## How It Works
 
@@ -213,9 +244,11 @@ These limitations do not define the final scope of the project. Support will be 
 
 Version 0.1.0 ALPHA has successfully completed:
 
-- 21 planned functional tests.
+- 21 functional tests.
 - 4 final regression tests.
+- 5 final distribution and installation tests.
 - In-game verification using Polish and French translation dictionaries.
+- Extended record name and user interface compatibility verification.
 
 During the final Polish dictionary regression test, the script processed 1,897 valid dictionary entries and applied translations to 2,050 records:
 
